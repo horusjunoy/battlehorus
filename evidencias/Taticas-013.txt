@@ -1,0 +1,21 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+t=0 sem intervenção → { "winner": "B", "reason": "delivery" } fim=815
+t=1 Buscar motor → { "winner": "A", "reason": "delivery" } fim=780
+t=30 Buscar motor → { "winner": "A", "reason": "delivery" } fim=780
+t=60 Buscar motor → { "winner": "A", "reason": "delivery" } fim=780
+t=90 Buscar motor → { "winner": "A", "reason": "delivery" } fim=780
+t=120 Buscar motor → { "winner": "B", "reason": "delivery" } fim=1040
+t=168  → { "winner": "B", "reason": "delivery" } fim=815
+t=180  → { "winner": "B", "reason": "delivery" } fim=815
+t=210  → { "winner": "B", "reason": "delivery" } fim=815
+t=300 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=672
+t=315 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=685
+t=330 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=723
+t=345 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=688
+t=360 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=679
+t=375 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=679
+t=390 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=679
+t=405 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=679
+t=420 Fugir com motor → { "winner": "A", "reason": "delivery" } fim=679
+18 cenários, 0 divergências

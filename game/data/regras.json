@@ -1,0 +1,15 @@
+{
+ "version":1,"pilot":{"period":6,"decision":12,"trail":36,"saving":60},"lanes":{"A":[0,0,1],"B":[1,0,0]},"hz":30,"normal":1800,"extra":300,"respawn":90,"pickup_radius":24,"push":48,"carry_factor":0.7,
+ "charge":{"start":1,"cap":2,"period":240,"cost":1},
+ "maps":{"cais":{"lane_y":[100,300],"links":[80,500,920]},"farol":{"lane_y":[100,300],"links":[80,320,500,680,920]}},
+ "bases":[80,920],"motor":[500,200],"start":["pingo","muro","rebite"],
+ "robots":{
+  "pingo":{"hp":90,"speed":78,"damage":9,"range":110,"period":21,"dash":160,"loaded":80},
+  "muro":{"hp":180,"speed":44,"damage":12,"range":120,"period":30,"shield_ticks":75,"width":120},
+  "rebite":{"hp":105,"speed":54,"damage":8,"range":150,"period":24,"hook":240},
+  "faisca":{"hp":85,"speed":64,"damage":7,"range":140,"period":18,"cast":210,"radius":75,"warn":18,"stun":30},
+  "fita":{"hp":100,"speed":58,"damage":8,"range":120,"period":21,"cast":100,"life":120,"copy_hp":35},
+  "broca":{"hp":145,"speed":50,"damage":11,"range":85,"period":24,"cast":120,"life":150}
+ }
+}
+

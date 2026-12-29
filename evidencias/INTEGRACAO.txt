@@ -1,0 +1,12 @@
++ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 tools/verificar.py
+OK 13 tarefas, 27 casos, links, atributos, tempos e mapas
++ /usr/local/bin/godot --version
++ /usr/local/bin/godot --headless --path game --import
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
++ /usr/local/bin/godot --headless --path game --quit-after 4
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
++ /usr/local/bin/godot --headless --path game -- --check
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+BH_ART_OK
+BH_FLOW_OK
+Somente S0 sem janela. APK, testes de combate e aparelho pendentes. Sem adb ou sdkmanager no PATH e sem templates no local padrão.

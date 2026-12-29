@@ -1,0 +1,6 @@
+python3 tools/verificar.py
+OK 13 tarefas, 27 casos, links, atributos, tempos e mapas
+godot --headless --path game -- --check
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+BH_FLOW_OK

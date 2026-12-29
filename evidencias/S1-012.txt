@@ -1,0 +1,56 @@
+OK 13 tarefas, 27 casos, links, atributos, tempos e mapas
+4.8.stable.official.6b1d9928d
+BH_ART_OK
+Dois toques Pingo / Impulso ativado! Pingo avançou na pista   •   −1 carga
+Dois toques Muro / Muro ergueu o escudo para a direita por 2,5 s   •   −1 carga
+Dois toques Rebite / Rebite puxou Pingo até ela   •   −1 carga
+QA13 pausa, alvo e cancelamento OK
+Partida 1 { "winner": "A", "reason": "delivery" } t=592
+Partida 2 { "winner": "B", "reason": "delivery" } t=815
+Partida 3 { "winner": "A", "reason": "delivery" } t=592
+Partida 4 { "winner": "B", "reason": "delivery" } t=815
+Partida 5 { "winner": "A", "reason": "delivery" } t=592
+Partida 6 { "winner": "B", "reason": "delivery" } t=815
+Partida 7 { "winner": "A", "reason": "delivery" } t=592
+Partida 8 { "winner": "B", "reason": "delivery" } t=815
+Partida 9 { "winner": "A", "reason": "delivery" } t=592
+Partida 10 { "winner": "B", "reason": "delivery" } t=815
+Atalho Buscar motor t=30 resultado { "winner": "A", "reason": "delivery" }
+Atalho Fugir com motor t=330 resultado { "winner": "A", "reason": "delivery" }
+QA14 tempo e dez revanches OK
+BH_FLOW_OK
+PASSOU QA01 início
+PASSOU QA02 movimento e isolamento
+PASSOU QA03 duplo nocaute
+PASSOU QA03 retorno em 91
+PASSOU QA04 recuo
+PASSOU QA04 vaga
+PASSOU QA05 velocidade
+PASSOU QA05 entrega única
+PASSOU QA06 delivery
+PASSOU QA06 clock
+PASSOU QA06 extra
+PASSOU QA07 cenário 0
+PASSOU QA07 cenário 1
+PASSOU QA07 cenário 2
+PASSOU QA07 cenário 3
+PASSOU QA08 reserva
+PASSOU QA08 uso 1
+PASSOU QA08 uso 2
+PASSOU QA08 uso 3
+PASSOU QA09 combinação
+PASSOU QA09 esquina
+PASSOU QA08 aliado morto
+PASSOU QA10 limite
+PASSOU QA10 frente
+PASSOU QA10 costas
+PASSOU QA10 expiração
+PASSOU QA11 guincho e funções
+PASSOU QA11 troca
+Sem intervenção válida { "winner": "B", "reason": "delivery" } t=815 comandos=5
+PASSOU QA12 replay completo
+PASSOU QA09 cruzamento sem truncar impulso
+PASSOU QA09 contato ao longo do cabo
+PASSOU QA08 fila e passo
+PASSOU QA08 projeção
+33 verificações, 0 falhas
